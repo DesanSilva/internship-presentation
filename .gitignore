@@ -1,0 +1,22 @@
+# older versions of the talk
+internship_talk/
+internship_talk_site_v2/
+
+# original photos and downloads, the page uses the smaller copies in media/
+/*.jpeg
+/*.jpg
+/*.png
+/*.zip
+WhatsApp*/
+
+# pictures that no slide uses any more
+media/both_places.jpg
+media/sake_bench.jpg
+media/sake_clip_poster.jpg
+media/sake_photo.jpg
+media/sake_spectra.jpg
+media/sake_taps.jpg
+
+.DS_Store
+*.swp
+*~
