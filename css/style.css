@@ -26,7 +26,7 @@ body.hide-cursor{cursor:none}
 
 /* ---------- slides ---------- */
 .slide{position:absolute;inset:0;visibility:hidden;color:var(--paper);overflow:hidden}
-.slide.is-active{visibility:visible;will-change:transform}
+.slide.is-active{visibility:visible}
 .slide.is-active > *{visibility:visible}   /* explicit: some browsers keep the old value after a cut-off fade */
 .slide.at-title > :not(.zcover):not(.notes){visibility:hidden}
 .slide > *{position:absolute}
